@@ -37,6 +37,9 @@
 		1D4C081E20192BAF00B1876F /* GADMAdapterAppLovin.m in Sources */ = {isa = PBXBuildFile; fileRef = 1D4C081320192BAF00B1876F /* GADMAdapterAppLovin.m */; };
 		1D4C081F20192BAF00B1876F /* GADMAdapterAppLovinExtras.m in Sources */ = {isa = PBXBuildFile; fileRef = 1D4C081420192BAF00B1876F /* GADMAdapterAppLovinExtras.m */; };
 		1D4C082020192BAF00B1876F /* GADMAdapterAppLovinUtils.m in Sources */ = {isa = PBXBuildFile; fileRef = 1D4C081520192BAF00B1876F /* GADMAdapterAppLovinUtils.m */; };
+		AD00C4992B871596007C85F6 /* AppLovinClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD00C4992B871596007C85F5 /* AppLovinClient.swift */; };
+		AD00C4992B871596007C85F7 /* AppLovinClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD00C4992B871596007C85F5 /* AppLovinClient.swift */; };
+		AD00C4992B871596007C85F8 /* AppLovinClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD00C4992B871596007C85F5 /* AppLovinClient.swift */; };
 		1D4C082120192BAF00B1876F /* GADMAdapterAppLovinRewardBasedVideoAd.h in Headers */ = {isa = PBXBuildFile; fileRef = 1D4C081620192BAF00B1876F /* GADMAdapterAppLovinRewardBasedVideoAd.h */; };
 		1D4C082220192BAF00B1876F /* GADMAdapterAppLovinConstant.h in Headers */ = {isa = PBXBuildFile; fileRef = 1D4C081720192BAF00B1876F /* GADMAdapterAppLovinConstant.h */; };
 		1D4C082320192BAF00B1876F /* GADMAdapterAppLovinConstant.m in Sources */ = {isa = PBXBuildFile; fileRef = 1D4C081820192BAF00B1876F /* GADMAdapterAppLovinConstant.m */; };
@@ -186,6 +189,8 @@
 		1D4C081320192BAF00B1876F /* GADMAdapterAppLovin.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = GADMAdapterAppLovin.m; sourceTree = "<group>"; };
 		1D4C081420192BAF00B1876F /* GADMAdapterAppLovinExtras.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = GADMAdapterAppLovinExtras.m; sourceTree = "<group>"; };
 		1D4C081520192BAF00B1876F /* GADMAdapterAppLovinUtils.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = GADMAdapterAppLovinUtils.m; sourceTree = "<group>"; };
+		AD00C4992B871596007C85F5 /* AppLovinClient.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AppLovinClient.swift; sourceTree = "<group>"; };
+		AD00C4992B871596007C85F4 /* AppLovinAdapter-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "AppLovinAdapter-Bridging-Header.h"; sourceTree = "<group>"; };
 		1D4C081620192BAF00B1876F /* GADMAdapterAppLovinRewardBasedVideoAd.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = GADMAdapterAppLovinRewardBasedVideoAd.h; sourceTree = "<group>"; };
 		1D4C081720192BAF00B1876F /* GADMAdapterAppLovinConstant.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = GADMAdapterAppLovinConstant.h; sourceTree = "<group>"; };
 		1D4C081820192BAF00B1876F /* GADMAdapterAppLovinConstant.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = GADMAdapterAppLovinConstant.m; sourceTree = "<group>"; };
@@ -337,6 +342,8 @@
 				1D4C081B20192BAF00B1876F /* GADMAdapterAppLovinRewardBasedVideoAd.m */,
 				1D4C081C20192BAF00B1876F /* GADMAdapterAppLovinUtils.h */,
 				1D4C081520192BAF00B1876F /* GADMAdapterAppLovinUtils.m */,
+				AD00C4992B871596007C85F5 /* AppLovinClient.swift */,
+				AD00C4992B871596007C85F4 /* AppLovinAdapter-Bridging-Header.h */,
 				45BFFBCC2228ADE100C96A67 /* GADMediationAdapterAppLovin.m */,
 			);
 			path = AppLovinAdapter;
@@ -627,6 +634,7 @@
 				454A17BB2332B7C10022ACF9 /* GADMAdapterAppLovinBannerDelegate.m in Sources */,
 				1D4C081F20192BAF00B1876F /* GADMAdapterAppLovinExtras.m in Sources */,
 				1D4C082020192BAF00B1876F /* GADMAdapterAppLovinUtils.m in Sources */,
+				AD00C4992B871596007C85F6 /* AppLovinClient.swift in Sources */,
 				454A17BF2332B96F0022ACF9 /* GADMAdapterAppLovinInterstitialDelegate.m in Sources */,
 				00C843B52686BB5B00B351BE /* GADMAdapterAppLovinInitializer.m in Sources */,
 				23FB831426A7474700ECBBE0 /* GADMRTBAdapterAppLovinInterstitialRenderer.m in Sources */,
@@ -657,6 +665,7 @@
 				AD6E3A202EA1680000818296 /* GADMAdapterAppLovinBannerDelegate.m in Sources */,
 				AD6E3A212EA1680000818296 /* GADMAdapterAppLovinExtras.m in Sources */,
 				AD6E3A222EA1680000818296 /* GADMAdapterAppLovinUtils.m in Sources */,
+				AD00C4992B871596007C85F7 /* AppLovinClient.swift in Sources */,
 				AD6E3A232EA1680000818296 /* GADMAdapterAppLovinInterstitialDelegate.m in Sources */,
 				AD6E3A242EA1680000818296 /* GADMAdapterAppLovinInitializer.m in Sources */,
 				AD6E3A252EA1680000818296 /* GADMRTBAdapterAppLovinInterstitialRenderer.m in Sources */,
@@ -680,6 +689,7 @@
 				ADA6B8F12CF145F8009C8FDA /* GADMAdapterAppLovinBannerDelegate.m in Sources */,
 				ADA6B8F22CF145F8009C8FDA /* GADMAdapterAppLovinExtras.m in Sources */,
 				ADA6B8F32CF145F8009C8FDA /* GADMAdapterAppLovinUtils.m in Sources */,
+				AD00C4992B871596007C85F8 /* AppLovinClient.swift in Sources */,
 				ADA6B8F42CF145F8009C8FDA /* GADMAdapterAppLovinInterstitialDelegate.m in Sources */,
 				ADA6B8F52CF145F8009C8FDA /* GADMAdapterAppLovinInitializer.m in Sources */,
 				ADA6B8F62CF145F8009C8FDA /* GADMRTBAdapterAppLovinInterstitialRenderer.m in Sources */,
@@ -783,6 +793,8 @@
 				MIN_OS_MAJOR_VERSION = 10;
 				MIN_OS_MAJOR_VERSION_64_BIT = 10;
 				MTL_ENABLE_DEBUG_INFO = YES;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 			};
 			name = Debug;
 		};
@@ -823,6 +835,8 @@
 				MIN_OS_MAJOR_VERSION_64_BIT = 10;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				VALIDATE_PRODUCT = YES;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 			};
 			name = Release;
 		};
@@ -961,32 +975,48 @@
 		AD6E3A412EA1680000818296 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				DEFINES_MODULE = YES;
 				PRODUCT_NAME = "${PRODUCT_NAME}";
 				SKIP_INSTALL = YES;
+				PRODUCT_MODULE_NAME = AppLovinAdapter;
+				SWIFT_OBJC_BRIDGING_HEADER = "AppLovinAdapter/AppLovinAdapter-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
 			};
 			name = Debug;
 		};
 		AD6E3A422EA1680000818296 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				DEFINES_MODULE = YES;
 				PRODUCT_NAME = "${PRODUCT_NAME}";
 				SKIP_INSTALL = YES;
+				PRODUCT_MODULE_NAME = AppLovinAdapter;
+				SWIFT_OBJC_BRIDGING_HEADER = "AppLovinAdapter/AppLovinAdapter-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
 			};
 			name = Release;
 		};
 		ADA6B9122CF145F8009C8FDA /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				DEFINES_MODULE = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
+				PRODUCT_MODULE_NAME = AppLovinAdapter;
+				SWIFT_OBJC_BRIDGING_HEADER = "AppLovinAdapter/AppLovinAdapter-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
 			};
 			name = Debug;
 		};
 		ADA6B9132CF145F8009C8FDA /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				DEFINES_MODULE = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
+				PRODUCT_MODULE_NAME = AppLovinAdapter;
+				SWIFT_OBJC_BRIDGING_HEADER = "AppLovinAdapter/AppLovinAdapter-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
 			};
 			name = Release;
 		};

@@ -418,3 +418,20 @@ abstract_target 'Default' do
   end
 
 end
+
+post_install do |installer|
+  puts "=== PODS POST_INSTALL HOOK EXECUTING ==="
+  installer.pods_project.build_configurations.each do |config|
+    config.build_settings['SUPPORTED_PLATFORMS'] = 'iphoneos iphonesimulator'
+    config.build_settings['SDKROOT'] = 'iphoneos'
+    config.build_settings.delete('VALID_ARCHS')
+  end
+  installer.pods_project.targets.each do |target|
+    puts "Configuring platform settings for Pod target: #{target.name}"
+    target.build_configurations.each do |config|
+      config.build_settings['SUPPORTED_PLATFORMS'] = 'iphoneos iphonesimulator'
+      config.build_settings['SDKROOT'] = 'iphoneos'
+      config.build_settings.delete('VALID_ARCHS')
+    end
+  end
+end
